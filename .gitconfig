@@ -1,0 +1,42 @@
+[user]
+    name = ahmad-jarrar
+    email = ahmad.jarrar1@outlook.com
+
+[core]
+    editor = vim
+    excludesfile = ~/.gitignore_global
+    autocrlf = input
+    pager = less -FRX
+
+[init]
+    defaultBranch = main
+
+[pull]
+    rebase = true
+
+[push]
+    autoSetupRemote = true
+
+[fetch]
+    prune = true
+
+[merge]
+    conflictstyle = diff3
+
+[diff]
+    colorMoved = default
+
+[alias]
+    st = status -sb
+    co = checkout
+    br = branch
+    ci = commit
+    ca = commit --amend
+    unstage = reset HEAD --
+    last = log -1 HEAD
+    lg = log --oneline --graph --decorate --all
+    df = diff
+    ds = diff --staged
+
+[color]
+    ui = auto
